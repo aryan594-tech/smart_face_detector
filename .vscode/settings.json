@@ -1,0 +1,15 @@
+{
+    "accessibility.signals.lineHasError": {
+        "announcement": "off",
+        "sound": "off"
+    },
+    "accessibility.signals.codeActionTriggered": {
+        "sound": "off"
+    },
+    "accessibility.signals.lineHasBreakpoint": {
+        "sound": "off"
+    },
+    "accessibility.signals.lineHasWarning": {
+        "announcement": "off"
+    }
+}
